@@ -11,7 +11,7 @@ package-mode = false
 
 [tool.poetry.dependencies]
 python = ">=3.14.2,<4.0"
-elasticsearch = "==9.5.1"
+elasticsearch = "==9.6.1"
 
 [tool.poetry.group.dev.dependencies]
 colorlog = "==6.12.0"
